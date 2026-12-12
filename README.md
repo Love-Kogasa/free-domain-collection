@@ -39,6 +39,13 @@
 * [\*.is-local.org](https://open-domains.net/)
 * [\*.localplayer.dev](https://open-domains.net/)
 
+### wwxx.uk
+公益免费二级域名，四个后缀可选，自建权威 DNS + DNSSEC、一键泛域名证书、DDNS，八语言面板，开放注册、审核后生效；按年免费续期，NS 委派经审核后开通
+* [\*.wwxx.uk](https://dns.wwxx.uk/)
+* [\*.kk5.uk](https://dns.wwxx.uk/)
+* [\*.xmx.lat](https://dns.wwxx.uk/)
+* [\*.baba.lat](https://dns.wwxx.uk/)
+
 ## 有内容限定
 不无条件提供NS记录  
 * [\*.is-a.dev](https://docs.is-a.dev) *xxx.is-a.dev仅允许被用于个人开发页面，子域没有该限制*  
@@ -150,3 +157,7 @@
 * [\*.part-of.my.id](https://part-of.my.id/)
 * [\*.zako.work](https://github.com/MuskaNet/zako.work)
 * [\*.makesome.cool](https://github.com/1834423612/makesome.cool)
+* [\*.wwxx.uk](https://dns.wwxx.uk/)
+* [\*.kk5.uk](https://dns.wwxx.uk/)
+* [\*.xmx.lat](https://dns.wwxx.uk/)
+* [\*.baba.lat](https://dns.wwxx.uk/)
